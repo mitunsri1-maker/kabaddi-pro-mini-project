@@ -1,0 +1,6 @@
+{
+  "name": "KABADDI PRO",
+  "description": "ONE LEAGUE. EVERY RAID. EVERY POINT. Professional Kabaddi League Management & Live Broadcast Scoring Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
